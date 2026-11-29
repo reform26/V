@@ -5,9 +5,9 @@ window.RF_FALLBACK['data/chairpersons.json']={
   "note": "조직 현황 데이터. status: chairperson(당협위원장) | organizing_chair(조직위원장) | application(조직위 신청). sggCode는 지도 데이터의 SGG_Code, sggName은 대조용 CSV 선거구명. 인사 변경 시 이 파일만 수정",
   "expectedCounts": {
    "chairperson": 16,
-   "organizing_chair": 10,
+   "organizing_chair": 11,
    "application": 1,
-   "total": 27
+   "total": 28
   },
   "test": false
  },
@@ -860,8 +860,8 @@ window.RF_FALLBACK['data/chairpersons.json']={
   "photo": "https://i.imgur.com/sA6Zbmx.png",
   "region": "경기",
   "districtName": "의왕시·과천시",
-  "status": "application",
-  "statusLabel": "조직위 신청",
+  "status": "organizing_chair",
+  "statusLabel": "조직위원장",
   "sggCode": "2412401",
   "sggName": "경기 의왕과천",
   "party": "개혁신당",
@@ -872,6 +872,7 @@ window.RF_FALLBACK['data/chairpersons.json']={
    "개혁신당 대변인"
   ],
   "activities": [],
+  "age": 53,
   "sns": [
    {
     "label": "페이스북",
@@ -884,6 +885,50 @@ window.RF_FALLBACK['data/chairpersons.json']={
    {
     "label": "블로그",
     "url": "https://blog.naver.com/mulan1997"
+   }
+  ]
+ },
+ {
+  "personId": "person_028",
+  "name": "김성열",
+  "photo": "https://i.imgur.com/JNM9vTt.png",
+  "region": "경기",
+  "districtName": "평택시 갑",
+  "status": "application",
+  "statusLabel": "조직위 신청",
+  "sggCode": "2411501",
+  "sggName": "경기 평택갑",
+  "party": "개혁신당",
+  "education": [],
+  "career": [
+   "개혁신당 최고위원(지명)",
+   "전)양천구 갑 당협위원장",
+   "제21대 대선 선대위 대변인",
+   "전) 개혁신당 사무부총장",
+   "전) 개혁신당 대표 공보특보",
+   "전) 개혁신당 수석대변인",
+   "전) 개혁신당 조직본부장",
+   "전) 노웅래 국회의원 보좌관",
+   "전) 민주연구원 원장 보좌관",
+   "전) 더불어민주당 최고위원 보좌관",
+   "전) 민생당 대표 보좌관",
+   "전) 민주평화당 유성엽 원내대표 보좌관",
+   "전) 제20대 국회 교육문화체육관광위원회 위원장 비서관"
+  ],
+  "activities": [],
+  "age": 43,
+  "sns": [
+   {
+    "label": "페이스북",
+    "url": "https://www.facebook.com/profile.php?id=61555831312760"
+   },
+   {
+    "label": "인스타그램",
+    "url": "https://www.instagram.com/xury0719"
+   },
+   {
+    "label": "블로그",
+    "url": "https://blog.naver.com/declaimer/"
    }
   ]
  }
