@@ -940,13 +940,41 @@
    "sggCode": "2414802",
    "sggName": "경기 화성병",
    "party": "개혁신당",
-   "education": [],
-   "career": [
-    "개혁신당 대변인",
-    "화성시 병 당협위원장"
+   "education": [
+    "서울과학기술대학교",
+    "서라벌고등학교"
    ],
-   "activities": [],
-   "sns": []
+   "career": [
+    "개혁신당 대변인(2026년 6월부터)",
+    "화성시 병 당협위원장",
+    "국회의원 보좌진으로 14년 근무",
+    "전) 김정재 국회의원실 선임비서관"
+   ],
+   "activities": [
+    {
+     "period": "2026.12",
+     "text": "생활정치 ‘주영주영’ 토크콘서트 사회"
+    },
+    {
+     "period": "2026.09",
+     "text": "중앙선거방송토론위원회 제1차 정책토론회 개혁신당 토론자"
+    }
+   ],
+   "sns": [
+    {
+     "label": "페이스북",
+     "url": "https://www.facebook.com/go.eo.2025"
+    },
+    {
+     "label": "인스타그램",
+     "url": "https://www.instagram.com/iron_cha_/"
+    },
+    {
+     "label": "유튜브 · 차호차오른다",
+     "url": "https://www.youtube.com/channel/UCQe4oMByA6N-YB6zhN16Unw"
+    }
+   ],
+   "photo": "https://home.reformparty.kr/assets/cms/2026/11/ac8f82a47fe703444183aab301c1a5ca.jpg?v=1798071249"
   }
  ]
 }
