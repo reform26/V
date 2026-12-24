@@ -4,10 +4,10 @@ window.RF_FALLBACK['data/chairpersons.json']={
  "_meta": {
   "note": "조직 현황 데이터. status: chairperson(당협위원장) | organizing_chair(조직위원장) | application(조직위 신청). sggCode는 지도 데이터의 SGG_Code, sggName은 대조용 CSV 선거구명. 인사 변경 시 이 파일만 수정",
   "expectedCounts": {
-   "chairperson": 17,
+   "chairperson": 18,
    "organizing_chair": 10,
    "application": 1,
-   "total": 28
+   "total": 29
   },
   "test": false
  },
@@ -931,6 +931,24 @@ window.RF_FALLBACK['data/chairpersons.json']={
     "url": "https://blog.naver.com/declaimer/"
    }
   ]
- }
+ },
+  {
+   "personId": "person_029",
+   "name": "차호",
+   "region": "경기",
+   "districtName": "화성시 병",
+   "status": "chairperson",
+   "statusLabel": "당협위원장",
+   "sggCode": "2414802",
+   "sggName": "경기 화성병",
+   "party": "개혁신당",
+   "education": [],
+   "career": [
+    "개혁신당 대변인",
+    "화성시 병 당협위원장"
+   ],
+   "activities": [],
+   "sns": []
+  }
  ]
 };
