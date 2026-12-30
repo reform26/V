@@ -69,24 +69,11 @@ window.avatar=p=>`<div class="ph">${initials(p.name)}${p.photo?`<img src="${esc(
  const on=e=>{if(!saved())apply(e.matches?'dark':'light')};mq.addEventListener?mq.addEventListener('change',on):mq.addListener(on);
 })();
 
-/* 비공식 사이트 안내: 접속하면 표시. '확인했어요'(또는 Esc·바깥 클릭)는 이번 접속(탭) 동안만, '오늘은 다시 보지 않기'는 오늘 자정까지 숨김. 하단에는 항상 한 줄 안내.
- * 문구를 바꿔 모두에게 다시 보여주고 싶으면 아래 KEY의 v1을 v2로 올리세요. */
+/* 비공식 사이트 안내는 각 페이지 하단에 표시 */
 (function(){
- const KEY='rf-notice-v1',URL='https://reformparty.kr/';
+ const URL='https://reformparty.kr/';
  const m=document.querySelector('main');
  if(m)m.insertAdjacentHTML('beforeend',`<p class="site-note">이 사이트는 개혁신당 공식 사이트가 아닌 당원 개인이 만든 사이트입니다. 실제 정보와 다를 수 있으니 정확한 내용은 <a href="${URL}" target="_blank" rel="noopener noreferrer">당 홈페이지</a>에서 확인하세요.</p>`);
- const today=()=>{const d=new Date();return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate()};
- try{if(localStorage.getItem(KEY)===today()||sessionStorage.getItem(KEY))return}catch(e){}
- const prev=document.activeElement,chk='<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="M7.6 12.4l3 3 5.8-6.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
- const w=document.createElement('div');w.className='nt-back';
- w.innerHTML=`<div class="nt" role="dialog" aria-modal="true" aria-labelledby="nt-t" aria-describedby="nt-d"><div class="nt-ic" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v5.5"/><circle cx="12" cy="7.6" r=".6" fill="currentColor"/></svg></div><h2 id="nt-t">개혁신당 공식 사이트가 아니에요</h2><p id="nt-d" class="nt-sub">당원 개인이 만든 사이트입니다.</p><ul class="nt-list"><li>${chk}<span>정확한 정보는 <a href="${URL}" target="_blank" rel="noopener noreferrer">reformparty.kr</a> 당 홈페이지에서 확인하세요</span></li><li>${chk}<span>실제 정보와 다른 점이 있을 수 있으니 유의해 주세요</span></li></ul><div class="nt-btns"><button type="button" class="nt-sk" id="nt-today">오늘은 다시 보지 않기</button><button type="button" class="nt-ok" id="nt-ok">확인했어요</button></div></div>`;
- document.body.appendChild(w);document.body.style.overflow='hidden';
- const ok=w.querySelector('#nt-ok');ok.focus();
- const close=day=>{try{day===true?localStorage.setItem(KEY,today()):sessionStorage.setItem(KEY,'1')}catch(e){}removeEventListener('keydown',key);document.body.style.overflow='';w.classList.add('out');setTimeout(()=>w.remove(),170);if(prev&&prev.focus)prev.focus()};
- function key(e){if(e.key==='Escape'){close();return}
-  if(e.key==='Tab'){const f=[...w.querySelectorAll('a,button')],i=f.indexOf(document.activeElement);
-   if(e.shiftKey&&i<=0){e.preventDefault();f[f.length-1].focus()}else if(!e.shiftKey&&i===f.length-1){e.preventDefault();f[0].focus()}}}
- addEventListener('keydown',key);ok.onclick=()=>close();w.querySelector('#nt-today').onclick=()=>close(true);w.addEventListener('click',e=>{if(e.target===w)close()});
 })();
 
 /* 15차: 사이트 하단 문의 안내 + 방문자 수 배지(우하단) (모든 페이지 공통). 메일 주소는 MAIL 한 곳에서만 수정 */
